@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Reservas</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <header>Gestión de Reservas</header>
+
+  <div class="container">
+
+    <div class="nav">
+      <a href="index.html">Inicio</a>
+      <a href="libros.html">Libros</a>
+      <a href="usuarios.html">Usuarios</a>
+      <a href="login.html" onclick="logout()">Salir</a>
+    </div>
+
+    <h3>Registrar Reserva</h3>
+
+    <input id="r_usuario" placeholder="ID Usuario">
+    <input id="r_libro" placeholder="ID Libro">
+    <button onclick="crearReserva()">Guardar</button>
+
+    <h3>Listado</h3>
+    <table id="tablaReservas">
+      <tr>
+        <th>Usuario</th>
+        <th>Libro</th>
+        <th>Fecha</th>
+        <th>Estado</th>
+      </tr>
+    </table>
+
+  </div>
+
+  <script src="js/reservas.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

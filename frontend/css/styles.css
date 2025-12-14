@@ -1,0 +1,193 @@
+/* -------------------------------------- */
+/* GLOBAL */
+/* -------------------------------------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: #f3f6fb;
+    color: #333;
+}
+
+/* -------------------------------------- */
+/* NAVBAR SUPERIOR */
+/* -------------------------------------- */
+
+.navbar {
+    width: 100%;
+    background: #2155A3;
+    padding: 15px 25px;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h1 {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.navbar button {
+    background: #fff;
+    color: #2155A3;
+    font-weight: bold;
+    padding: 8px 18px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.navbar button:hover {
+    background: #dce6f6;
+}
+
+/* -------------------------------------- */
+/* SIDEBAR */
+/* -------------------------------------- */
+
+.sidebar {
+    width: 220px;
+    height: calc(100vh - 60px);
+    background: #f7f9fc;
+    border-right: 1px solid #d9e1ec;
+    padding-top: 20px;
+    position: fixed;
+}
+
+.sidebar a {
+    display: block;
+    padding: 12px 20px;
+    font-size: 16px;
+    text-decoration: none;
+    color: #2155A3;
+    font-weight: 500;
+    transition: 0.2s;
+    border-radius: 8px;
+    margin: 5px 10px;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background: #e3edfb;
+}
+
+/* -------------------------------------- */
+/* CONTENIDO PRINCIPAL */
+/* -------------------------------------- */
+
+.content {
+    margin-left: 240px;
+    padding: 30px;
+}
+
+.content h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #2155A3;
+}
+
+/* -------------------------------------- */
+/* FORM CONTAINER */
+/* -------------------------------------- */
+
+.card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    margin-bottom: 25px;
+}
+
+label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    display: block;
+    color: #2155A3;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d9dfe8;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+button {
+    background: #2155A3;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: .2s;
+}
+
+button:hover {
+    background: #183e78;
+}
+
+/* -------------------------------------- */
+/* TABLAS */
+/* -------------------------------------- */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+th {
+    background: #2155A3;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #eef1f7;
+}
+
+tr:nth-child(even) {
+    background: #f7f9fc;
+}
+
+tr:hover {
+    background: #eef4ff;
+}
+
+/* Botones dentro de tabla */
+.btn-edit {
+    background: #f0ad4e;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 8px;
+}
+
+.btn-edit:hover {
+    background: #cf943c;
+}
+
+.btn-delete {
+    background: #d9534f;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 8px;
+}
+
+.btn-delete:hover {
+    background: #b94743;
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Usuarios</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <header>Gestión de Usuarios</header>
+
+  <div class="container">
+
+    <div class="nav">
+      <a href="index.html">Inicio</a>
+      <a href="libros.html">Libros</a>
+      <a href="reservas.html">Reservas</a>
+      <a href="login.html" onclick="logout()">Salir</a>
+    </div>
+
+    <h3>Agregar Usuario</h3>
+
+    <input id="nombre" placeholder="Nombre">
+    <input id="u_email" placeholder="Correo">
+    <input id="u_tel" placeholder="Teléfono">
+    <input id="u_pass" placeholder="Contraseña">
+    <select id="u_rol">
+      <option value="user">Usuario</option>
+      <option value="admin">Administrador</option>
+    </select>
+    <button onclick="crearUsuario()">Guardar</button>
+
+    <h3>Lista de Usuarios</h3>
+    <table id="tablaUsuarios">
+      <tr>
+        <th>Nombre</th>
+        <th>Correo</th>
+        <th>Teléfono</th>
+        <th>Rol</th>
+        <th>Acción</th>
+      </tr>
+    </table>
+
+  </div>
+
+  <script src="js/usuarios.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

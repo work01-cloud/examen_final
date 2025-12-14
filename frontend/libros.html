@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Libros</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <header>Gestión de Libros</header>
+
+  <div class="container">
+
+    <div class="nav">
+      <a href="index.html">Inicio</a>
+      <a href="usuarios.html">Usuarios</a>
+      <a href="reservas.html">Reservas</a>
+      <a href="login.html" onclick="logout()">Salir</a>
+    </div>
+
+    <h3>Agregar Libro</h3>
+
+    <input id="titulo" placeholder="Título">
+    <input id="autor" placeholder="Autor">
+    <input id="categoria" placeholder="Categoría">
+    <button onclick="crearLibro()">Guardar</button>
+
+    <h3>Lista de Libros</h3>
+    <table id="tablaLibros">
+      <tr>
+        <th>Título</th>
+        <th>Autor</th>
+        <th>Categoría</th>
+        <th>Disponible</th>
+        <th>Acción</th>
+      </tr>
+    </table>
+
+  </div>
+
+  <script src="js/libros.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
